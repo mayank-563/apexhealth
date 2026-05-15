@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApexHealth | Premium Multispecialty Hospital</title>
+    <meta name="description" content="ApexHealth is a world-class multispecialty hospital providing advanced healthcare, expert doctors, and 24/7 emergency services.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="contact-info">
+                <span><i class="fa-solid fa-phone"></i> +1 (800) 123-4567</span>
+                <span><i class="fa-solid fa-envelope"></i> care@apexhealth.com</span>
+                <span><i class="fa-solid fa-location-dot"></i> 125 Healthcare Ave, NY 10001</span>
+            </div>
+            <div class="emergency-badge">
+                <i class="fa-solid fa-truck-medical"></i> 24/7 Emergency Care
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-notes-medical"></i>
+                <span>Apex<span>Health</span></span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#departments">Departments</a>
+                <a href="#doctors">Specialists</a>
+                <a href="#testimonials">Reviews</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="badge fade-up">World-Class Healthcare</span>
+            <h1 class="fade-up delay-1">Pioneering Medical Excellence,<br>Compassionate Care.</h1>
+            <p class="fade-up delay-2">We provide advanced medical treatments across diverse specialties with state-of-the-art technology and a team of internationally recognized experts. Your health is our priority.</p>
+            <div class="hero-buttons fade-up delay-3">
+                <a href="#appointment" class="btn btn-primary btn-lg">Schedule a Visit <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#departments" class="btn btn-secondary btn-lg">Explore Services</a>
+            </div>
+        </div>
+
+        <!-- Quick Info Bar overlapping hero and next section -->
+        <div class="quick-info-bar container fade-up delay-4">
+            <div class="info-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-user-doctor"></i></div>
+                <div class="info-text">
+                    <h3>Find a Doctor</h3>
+                    <p>Search by specialty or name</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="icon-wrapper"><i class="fa-regular fa-calendar-check"></i></div>
+                <div class="info-text">
+                    <h3>Book an Appointment</h3>
+                    <p>Schedule your visit online</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <div class="icon-wrapper"><i class="fa-solid fa-vial-circle-check"></i></div>
+                <div class="info-text">
+                    <h3>Lab Results</h3>
+                    <p>Access your reports securely</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container about-grid">
+            <div class="about-images reveal-left">
+                <div class="image-main">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=1000&auto=format&fit=crop" alt="Hospital Interior" loading="lazy">
+                </div>
+                <div class="image-floating">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=600&auto=format&fit=crop" alt="Medical Technology" loading="lazy">
+                    <div class="experience-badge">
+                        <span class="number">25+</span>
+                        <span class="text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content reveal-right">
+                <span class="section-subtitle">About ApexHealth</span>
+                <h2 class="section-title">Committed to Your Health and Happiness</h2>
+                <p>At ApexHealth, we merge cutting-edge medical technology with empathetic patient care. Our multispecialty hospital is equipped to handle complex cases across various medical fields, ensuring holistic recovery and well-being from the moment you step through our doors.</p>
+                <p class="mt-4">We believe that healthcare goes beyond treating symptoms; it's about nurturing the entire individual. Our facilities are designed to be calming and welcoming, minimizing the stress often associated with hospital visits.</p>
+                
+                <ul class="feature-list mt-4">
+                    <li><i class="fa-solid fa-check-circle"></i> Internationally Trained Specialists</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Modern Infrastructure & Advanced Robotics</li>
+                    <li><i class="fa-solid fa-check-circle"></i> 24/7 Trauma and Emergency Support</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Patient-Centric Healing Environment</li>
+                </ul>
+
+                <a href="#facilities" class="btn btn-outline mt-5">Discover Our Facilities</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Facilities Section (NEW) -->
+    <section id="facilities" class="facilities-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Infrastructure</span>
+                <h2 class="section-title">State-of-the-Art Facilities</h2>
+                <p class="section-desc">We continuously invest in the latest medical technology and facility upgrades to ensure accurate diagnoses and minimally invasive treatments.</p>
+            </div>
+            <div class="facility-grid">
+                <div class="facility-card reveal-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=800&auto=format&fit=crop" alt="Advanced ICU">
+                    <div class="facility-content">
+                        <h3>Advanced ICU</h3>
+                        <p>Fully equipped Intensive Care Units with 1:1 nursing ratios and constant monitoring for critical patients.</p>
+                    </div>
+                </div>
+                <div class="facility-card reveal-up delay-2">
+                    <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?q=80&w=800&auto=format&fit=crop" alt="Robotic Surgery">
+                    <div class="facility-content">
+                        <h3>Robotic Surgery Theaters</h3>
+                        <p>Precision surgical robots allowing for complex procedures with minimal incisions and faster recovery times.</p>
+                    </div>
+                </div>
+                <div class="facility-card reveal-up delay-3">
+                    <img src="https://images.unsplash.com/photo-1530497610245-94d3c16cda28?q=80&w=800&auto=format&fit=crop" alt="Imaging Center">
+                    <div class="facility-content">
+                        <h3>High-Res Imaging Center</h3>
+                        <p>3T MRI, 128-slice CT scans, and 3D Mammography for the most accurate diagnostic imaging available.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="departments-section section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Our Specialties</span>
+                <h2 class="section-title">Comprehensive Care Centers</h2>
+                <p class="section-desc">We offer a wide range of specialized medical services, bringing together expert physicians and advanced technology to provide the best possible outcomes.</p>
+            </div>
+
+            <div class="department-grid">
+                <!-- Cardiology -->
+                <div class="dept-card reveal-up delay-1">
+                    <div class="dept-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3>Cardiology</h3>
+                    <p>Advanced care for heart diseases, featuring state-of-the-art cath labs and non-invasive diagnostics.</p>
+                    <button class="dept-link btn-read-more" data-target="modal-cardiology">Read More <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <!-- Neurology -->
+                <div class="dept-card reveal-up delay-2">
+                    <div class="dept-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Neurology</h3>
+                    <p>Comprehensive diagnosis and treatment for disorders of the brain, spine, and nervous system.</p>
+                    <button class="dept-link btn-read-more" data-target="modal-neurology">Read More <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <!-- Orthopedics -->
+                <div class="dept-card reveal-up delay-3">
+                    <div class="dept-icon"><i class="fa-solid fa-bone"></i></div>
+                    <h3>Orthopedics</h3>
+                    <p>Expert care for bones, joints, and muscles, including joint replacement and sports medicine.</p>
+                    <button class="dept-link btn-read-more" data-target="modal-orthopedics">Read More <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <!-- Pediatrics -->
+                <div class="dept-card reveal-up delay-4">
+                    <div class="dept-icon"><i class="fa-solid fa-child"></i></div>
+                    <h3>Pediatrics</h3>
+                    <p>Compassionate care for infants, children, and adolescents, delivered by specialized pediatricians.</p>
+                    <button class="dept-link btn-read-more" data-target="modal-pediatrics">Read More <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <!-- Oncology -->
+                <div class="dept-card reveal-up delay-5">
+                    <div class="dept-icon"><i class="fa-solid fa-ribbon"></i></div>
+                    <h3>Oncology</h3>
+                    <p>Multidisciplinary cancer care combining surgery, chemotherapy, and radiation therapies.</p>
+                    <button class="dept-link btn-read-more" data-target="modal-oncology">Read More <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <!-- Diagnostics -->
+                <div class="dept-card reveal-up delay-6">
+                    <div class="dept-icon"><i class="fa-solid fa-microscope"></i></div>
+                    <h3>Diagnostics</h3>
+                    <p>High-precision imaging and laboratory services for accurate and timely diagnoses.</p>
+                    <button class="dept-link btn-read-more" data-target="modal-diagnostics">Read More <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="doctors-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Meet Our Experts</span>
+                <h2 class="section-title">World-Class Specialists</h2>
+                <p class="section-desc">Our team comprises highly qualified professionals dedicated to delivering the highest standard of patient care.</p>
+            </div>
+
+            <div class="doctor-grid">
+                <!-- Doctor 1 -->
+                <div class="doctor-card reveal-up delay-1">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=800&auto=format&fit=crop" alt="Dr. Sarah Jenkins" loading="lazy">
+                        <div class="doctor-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Sarah Jenkins</h3>
+                        <p class="specialty">Chief Cardiologist</p>
+                        <p class="credentials">MD, FACC - 15 Yrs Exp.</p>
+                    </div>
+                </div>
+                <!-- Doctor 2 -->
+                <div class="doctor-card reveal-up delay-2">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=800&auto=format&fit=crop" alt="Dr. Michael Chang" loading="lazy">
+                        <div class="doctor-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Michael Chang</h3>
+                        <p class="specialty">Head of Neurology</p>
+                        <p class="credentials">MD, PhD - 20 Yrs Exp.</p>
+                    </div>
+                </div>
+                <!-- Doctor 3 -->
+                <div class="doctor-card reveal-up delay-3">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1594824436998-df40ee197b1d?q=80&w=800&auto=format&fit=crop" alt="Dr. Emily Thorne" loading="lazy">
+                        <div class="doctor-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Emily Thorne</h3>
+                        <p class="specialty">Pediatrician</p>
+                        <p class="credentials">MD, FAAP - 12 Yrs Exp.</p>
+                    </div>
+                </div>
+                <!-- Doctor 4 -->
+                <div class="doctor-card reveal-up delay-4">
+                    <div class="doctor-image">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=800&auto=format&fit=crop" alt="Dr. David Martinez" loading="lazy">
+                        <div class="doctor-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. David Martinez</h3>
+                        <p class="specialty">Orthopedic Surgeon</p>
+                        <p class="credentials">MD, FAAOS - 18 Yrs Exp.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5 reveal-up">
+                <a href="#" class="btn btn-outline">View All Doctors</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Testimonials (NEW) -->
+    <section id="testimonials" class="testimonials-section section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Patient Stories</span>
+                <h2 class="section-title">What Our Patients Say</h2>
+                <p class="section-desc">Hear from the people who have experienced the ApexHealth difference firsthand.</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card reveal-up delay-1">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="quote">"The level of care I received during my heart bypass surgery was astounding. Dr. Jenkins and her team were incredibly professional and comforting. I owe them my life."</p>
+                    <div class="patient-info">
+                        <div class="patient-img">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop" alt="Patient">
+                        </div>
+                        <div>
+                            <h4>Robert C.</h4>
+                            <span>Cardiology Patient</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up delay-2">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="quote">"When my son broke his arm, we rushed to ApexHealth's emergency room. The pediatric orthopedic team handled it so smoothly that my son didn't shed a single tear. Outstanding service!"</p>
+                    <div class="patient-info">
+                        <div class="patient-img">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop" alt="Patient">
+                        </div>
+                        <div>
+                            <h4>Amanda W.</h4>
+                            <span>Mother of Patient</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up delay-3">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="quote">"The diagnostic facilities here are truly world-class. Getting an MRI used to be a stressful experience for me, but the staff here made me feel completely relaxed and the results were very prompt."</p>
+                    <div class="patient-info">
+                        <div class="patient-img">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop" alt="Patient">
+                        </div>
+                        <div>
+                            <h4>Marcus T.</h4>
+                            <span>Neurology Patient</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insurance & Partnerships (NEW) -->
+    <section class="insurance-section section-padding bg-light">
+        <div class="container text-center reveal-up">
+            <h2 class="section-title">Accepted Insurance & Health Plans</h2>
+            <p class="section-desc">We partner with major health insurance providers to ensure you receive seamless, cashless medical care. Please contact our billing department to verify your specific coverage.</p>
+            <div class="insurance-logos">
+                <div class="logo-item"><i class="fa-solid fa-shield-heart fa-3x" style="color: var(--primary);"></i><p>MediCare Plus</p></div>
+                <div class="logo-item"><i class="fa-solid fa-umbrella fa-3x" style="color: var(--primary);"></i><p>SecureHealth Ins.</p></div>
+                <div class="logo-item"><i class="fa-solid fa-house-medical-circle-check fa-3x" style="color: var(--primary);"></i><p>National Life</p></div>
+                <div class="logo-item"><i class="fa-solid fa-hand-holding-medical fa-3x" style="color: var(--primary);"></i><p>CareFirst Group</p></div>
+                <div class="logo-item"><i class="fa-solid fa-building-shield fa-3x" style="color: var(--primary);"></i><p>Global Shield</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="appointment-section">
+        <div class="appointment-wrapper">
+            <div class="appointment-image reveal-left">
+                <!-- Empty div with background image from CSS -->
+            </div>
+            <div class="appointment-form-container reveal-right">
+                <div class="form-content">
+                    <span class="section-subtitle">Book Your Visit</span>
+                    <h2 class="section-title">Request an Appointment</h2>
+                    <p>Fill out the form below and our team will get back to you to confirm your slot. For emergencies, please call our 24/7 hotline.</p>
+                    
+                    <form action="#" class="appointment-form" id="appointmentForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name <span class="required">*</span></label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="phone" placeholder="+1 (555) 000-0000" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="dob">Date of Birth</label>
+                                <input type="date" id="dob">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="department">Department <span class="required">*</span></label>
+                                <select id="department" required>
+                                    <option value="" disabled selected>Select Department</option>
+                                    <option value="cardiology">Cardiology</option>
+                                    <option value="neurology">Neurology</option>
+                                    <option value="orthopedics">Orthopedics</option>
+                                    <option value="pediatrics">Pediatrics</option>
+                                    <option value="oncology">Oncology</option>
+                                    <option value="diagnostics">Diagnostics / Lab</option>
+                                    <option value="other">Other / General</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Preferred Date <span class="required">*</span></label>
+                                <input type="date" id="date" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Medical History / Additional Notes</label>
+                            <textarea id="message" rows="4" placeholder="Briefly describe your symptoms, existing medical conditions, or any specific requests..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Confirm Appointment Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section (NEW) -->
+    <section class="faq-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Got Questions?</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-desc">Find quick answers to common queries regarding appointments, billing, and hospital policies.</p>
+            </div>
+            
+            <div class="faq-container reveal-up delay-1">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What are your visiting hours?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>General visiting hours are from 10:00 AM to 8:00 PM daily. Intensive Care Units (ICU) have restricted hours from 11:00 AM to 12:00 PM and 5:00 PM to 6:00 PM. Only two visitors are allowed per patient at a time.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do I need a referral to see a specialist?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>It depends on your insurance plan. Many HMO plans require a referral from your primary care physician, while PPO plans may allow you to book directly with our specialists. We recommend checking with your insurance provider first.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How can I access my medical records?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can securely access your lab results, imaging reports, and doctor's notes through our online Patient Portal. Alternatively, you can visit our Medical Records department in person with a valid photo ID.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is parking available at the hospital?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a multi-level parking garage on campus. Valet parking is also available at the main entrance for a nominal fee. Disability parking is located conveniently near all major entrances.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News / Blog Section (NEW) -->
+    <section class="news-section section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <span class="section-subtitle">Health Insights</span>
+                <h2 class="section-title">Latest News & Articles</h2>
+            </div>
+            <div class="news-grid">
+                <article class="news-card reveal-up delay-1">
+                    <img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?q=80&w=600&auto=format&fit=crop" alt="Heart Health">
+                    <div class="news-content">
+                        <span class="news-date">May 12, 2026</span>
+                        <h3><a href="#">5 Simple Daily Habits for Better Heart Health</a></h3>
+                        <p>Dr. Jenkins shares actionable advice on how minor lifestyle tweaks can significantly reduce your risk of cardiovascular diseases.</p>
+                        <a href="#" class="btn-text">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="news-card reveal-up delay-2">
+                    <img src="https://images.unsplash.com/photo-1584362917165-526a968579e8?q=80&w=600&auto=format&fit=crop" alt="New Tech">
+                    <div class="news-content">
+                        <span class="news-date">April 28, 2026</span>
+                        <h3><a href="#">ApexHealth Introduces New Robotic Surgery Wing</a></h3>
+                        <p>We are proud to announce the opening of our new robotic surgery wing, bringing minimally invasive surgical options to our community.</p>
+                        <a href="#" class="btn-text">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="news-card reveal-up delay-3">
+                    <img src="https://images.unsplash.com/photo-1511174511562-5f7f18b874f8?q=80&w=600&auto=format&fit=crop" alt="Mental Health">
+                    <div class="news-content">
+                        <span class="news-date">April 15, 2026</span>
+                        <h3><a href="#">Managing Stress in a Fast-Paced World</a></h3>
+                        <p>Our behavioral health experts discuss effective coping mechanisms for modern stress and anxiety management.</p>
+                        <a href="#" class="btn-text">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-item reveal-up delay-1">
+                <div class="stat-number">50K+</div>
+                <div class="stat-label">Happy Patients</div>
+            </div>
+            <div class="stat-item reveal-up delay-2">
+                <div class="stat-number">150+</div>
+                <div class="stat-label">Expert Doctors</div>
+            </div>
+            <div class="stat-item reveal-up delay-3">
+                <div class="stat-number">20+</div>
+                <div class="stat-label">Specialties</div>
+            </div>
+            <div class="stat-item reveal-up delay-4">
+                <div class="stat-number">12</div>
+                <div class="stat-label">Global Awards</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-notes-medical"></i>
+                    <span>Apex<span>Health</span></span>
+                </a>
+                <p>Providing world-class healthcare with a personal touch. We are committed to your health and well-being every step of the way.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#about"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="#facilities"><i class="fa-solid fa-chevron-right"></i> Facilities</a></li>
+                    <li><a href="#departments"><i class="fa-solid fa-chevron-right"></i> Departments</a></li>
+                    <li><a href="#doctors"><i class="fa-solid fa-chevron-right"></i> Our Doctors</a></li>
+                    <li><a href="#appointment"><i class="fa-solid fa-chevron-right"></i> Appointments</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Departments</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Cardiology</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Neurology</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Orthopedics</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Pediatrics</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Laboratory</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col contact-col">
+                <h3>Contact Us</h3>
+                <ul class="contact-details">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>125 Healthcare Ave, New York, NY 10001, USA</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+1 (800) 123-4567<br><small>24/7 Emergency Line</small></span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>contact@apexhealth.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 ApexHealth Multispecialty Hospital. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==============================================
+         MODALS (Hidden by Default)
+         ============================================== -->
+    <div class="modal-overlay" id="modal-overlay"></div>
+
+    <!-- Cardiology Modal -->
+    <div class="modal" id="modal-cardiology">
+        <button class="modal-close"><i class="fa-solid fa-times"></i></button>
+        <div class="modal-header">
+            <div class="modal-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h2>Department of Cardiology</h2>
+        </div>
+        <div class="modal-body">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=800&auto=format&fit=crop" alt="Cardiology" class="modal-img">
+            <p>Our Cardiology Department is recognized globally for its pioneering approaches to cardiovascular health. We offer comprehensive services ranging from preventive cardiology and early diagnostics to complex surgical interventions and cardiac rehabilitation.</p>
+            <h3>Key Services Provided:</h3>
+            <ul>
+                <li><i class="fa-solid fa-check"></i> Coronary Angiography and Angioplasty</li>
+                <li><i class="fa-solid fa-check"></i> Pacemaker and ICD Implantation</li>
+                <li><i class="fa-solid fa-check"></i> Non-Invasive Diagnostics (Echocardiogram, TMT, Holter)</li>
+                <li><i class="fa-solid fa-check"></i> Advanced Heart Failure Management</li>
+                <li><i class="fa-solid fa-check"></i> Minimally Invasive Heart Valve Surgery</li>
+            </ul>
+            <p><strong>Headed by:</strong> Dr. Sarah Jenkins</p>
+            <div class="modal-cta">
+                <a href="#appointment" class="btn btn-primary modal-book-btn">Book an Appointment in Cardiology</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Neurology Modal -->
+    <div class="modal" id="modal-neurology">
+        <button class="modal-close"><i class="fa-solid fa-times"></i></button>
+        <div class="modal-header">
+            <div class="modal-icon"><i class="fa-solid fa-brain"></i></div>
+            <h2>Department of Neurology</h2>
+        </div>
+        <div class="modal-body">
+            <p>The Department of Neurology at ApexHealth is equipped to treat the entire spectrum of neurological disorders. We utilize cutting-edge neuro-imaging and neuro-electrophysiology to accurately diagnose and manage conditions affecting the brain, spinal cord, and nerves.</p>
+            <h3>Key Services Provided:</h3>
+            <ul>
+                <li><i class="fa-solid fa-check"></i> Stroke Management and Rehabilitation (24/7 Stroke Unit)</li>
+                <li><i class="fa-solid fa-check"></i> Epilepsy and Seizure Control</li>
+                <li><i class="fa-solid fa-check"></i> Movement Disorders (Parkinson’s Disease)</li>
+                <li><i class="fa-solid fa-check"></i> Comprehensive Headache & Migraine Clinic</li>
+                <li><i class="fa-solid fa-check"></i> Complex Brain & Spine Surgeries</li>
+            </ul>
+            <p><strong>Headed by:</strong> Dr. Michael Chang</p>
+            <div class="modal-cta">
+                <a href="#appointment" class="btn btn-primary modal-book-btn">Book an Appointment in Neurology</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Orthopedics Modal -->
+    <div class="modal" id="modal-orthopedics">
+        <button class="modal-close"><i class="fa-solid fa-times"></i></button>
+        <div class="modal-header">
+            <div class="modal-icon"><i class="fa-solid fa-bone"></i></div>
+            <h2>Department of Orthopedics</h2>
+        </div>
+        <div class="modal-body">
+            <p>Dedicated to keeping you moving, our Orthopedics Department offers specialized care for bone and joint conditions. From sports injuries to degenerative arthritis, our orthopedic surgeons employ the latest techniques, including computer-navigated joint replacements, for faster recovery.</p>
+            <h3>Key Services Provided:</h3>
+            <ul>
+                <li><i class="fa-solid fa-check"></i> Total Knee and Hip Replacement</li>
+                <li><i class="fa-solid fa-check"></i> Sports Medicine and Arthroscopy</li>
+                <li><i class="fa-solid fa-check"></i> Spine Surgery and Rehabilitation</li>
+                <li><i class="fa-solid fa-check"></i> Pediatric Orthopedics</li>
+                <li><i class="fa-solid fa-check"></i> Complex Trauma and Fracture Management</li>
+            </ul>
+            <p><strong>Headed by:</strong> Dr. David Martinez</p>
+            <div class="modal-cta">
+                <a href="#appointment" class="btn btn-primary modal-book-btn">Book an Appointment in Orthopedics</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pediatrics Modal -->
+    <div class="modal" id="modal-pediatrics">
+        <button class="modal-close"><i class="fa-solid fa-times"></i></button>
+        <div class="modal-header">
+            <div class="modal-icon"><i class="fa-solid fa-child"></i></div>
+            <h2>Department of Pediatrics</h2>
+        </div>
+        <div class="modal-body">
+            <p>At ApexHealth, we understand that children are not just small adults. Our Pediatrics Department provides a child-friendly environment and comprehensive care spanning from neonatal intensive care to adolescent medicine.</p>
+            <h3>Key Services Provided:</h3>
+            <ul>
+                <li><i class="fa-solid fa-check"></i> Routine Check-ups and Immunizations</li>
+                <li><i class="fa-solid fa-check"></i> Level III Neonatal Intensive Care Unit (NICU)</li>
+                <li><i class="fa-solid fa-check"></i> Pediatric Surgery</li>
+                <li><i class="fa-solid fa-check"></i> Management of Chronic Childhood Illnesses</li>
+                <li><i class="fa-solid fa-check"></i> Child Psychology and Development Clinics</li>
+            </ul>
+            <p><strong>Headed by:</strong> Dr. Emily Thorne</p>
+            <div class="modal-cta">
+                <a href="#appointment" class="btn btn-primary modal-book-btn">Book an Appointment in Pediatrics</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Oncology Modal -->
+    <div class="modal" id="modal-oncology">
+        <button class="modal-close"><i class="fa-solid fa-times"></i></button>
+        <div class="modal-header">
+            <div class="modal-icon"><i class="fa-solid fa-ribbon"></i></div>
+            <h2>Department of Oncology</h2>
+        </div>
+        <div class="modal-body">
+            <p>Our Oncology center provides a holistic, multidisciplinary approach to cancer care. We bring together medical, surgical, and radiation oncologists to create personalized treatment plans based on the specific genetic makeup of the tumor.</p>
+            <h3>Key Services Provided:</h3>
+            <ul>
+                <li><i class="fa-solid fa-check"></i> Chemotherapy and Immunotherapy</li>
+                <li><i class="fa-solid fa-check"></i> Precision Radiation Therapy (TrueBeam STx)</li>
+                <li><i class="fa-solid fa-check"></i> Surgical Oncology (including Robotic Surgery)</li>
+                <li><i class="fa-solid fa-check"></i> Preventive Oncology and Screening</li>
+                <li><i class="fa-solid fa-check"></i> Pain Management and Palliative Care</li>
+            </ul>
+            <div class="modal-cta">
+                <a href="#appointment" class="btn btn-primary modal-book-btn">Book an Appointment in Oncology</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Diagnostics Modal -->
+    <div class="modal" id="modal-diagnostics">
+        <button class="modal-close"><i class="fa-solid fa-times"></i></button>
+        <div class="modal-header">
+            <div class="modal-icon"><i class="fa-solid fa-microscope"></i></div>
+            <h2>Department of Diagnostics</h2>
+        </div>
+        <div class="modal-body">
+            <p>Accurate diagnosis is the first step to effective treatment. Our diagnostic facilities operate 24/7, providing rapid, highly precise results using the latest generation of laboratory and imaging equipment.</p>
+            <h3>Key Services Provided:</h3>
+            <ul>
+                <li><i class="fa-solid fa-check"></i> Advanced Pathology and Microbiology Lab</li>
+                <li><i class="fa-solid fa-check"></i> 3T MRI & 128-Slice CT Scanning</li>
+                <li><i class="fa-solid fa-check"></i> Digital X-Ray and Ultrasound</li>
+                <li><i class="fa-solid fa-check"></i> Mammography and Bone Densitometry</li>
+                <li><i class="fa-solid fa-check"></i> Genetic Testing and Molecular Diagnostics</li>
+            </ul>
+            <div class="modal-cta">
+                <a href="#appointment" class="btn btn-primary modal-book-btn">Book a Lab/Imaging Appointment</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
